@@ -1,0 +1,46 @@
+temp_uploads/
+
+# 大文件和二进制文件
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.zip
+*.7z
+*.rar
+
+# FFmpeg 可执行文件
+ffmpeg_portable/bin/*.exe
+ffmpeg_portable/bin/*.dll
+ffmpeg_portable/bin/*.dylib
+ffmpeg_portable/bin/*.so
+
+# 临时输出文件
+output_*.mp4
+*.mov
+test.*
+temp_*.mp4
+temp_*.mov
+temp_*.wav
+
+# AI 处理生成的帧
+temp_uploads/ai_frames/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 环境文件
+.env
+.venv
+env/
+venv/

@@ -1,0 +1,24 @@
+# 视频合成工具依赖包
+
+# DOCX文件处理（可选，用于从DOCX生成字幕）
+python-docx>=0.8.11
+
+# AI智能抠像（可选，用于AI背景移除）
+rembg>=2.0.50
+onnxruntime>=1.15.0  # rembg的必需依赖
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
+
+# Web界面（可选，用于Web界面）
+streamlit>=1.28.0
+
+# 注意事项：
+# 1. FFmpeg需要单独安装（可运行 install_ffmpeg.py 自动安装）
+# 2. 如果只处理TXT文件，不需要安装python-docx
+# 3. 如果使用AI抠像，需要安装 rembg, opencv-python, numpy, pillow, onnxruntime
+# 4. 如果使用Web界面，需要安装 streamlit
+# 5. 安装命令: pip install -r requirements.txt
+# 6. 如果只安装AI抠像：pip install rembg opencv-python numpy pillow onnxruntime
+# 7. 如果只安装Web界面：pip install streamlit
+
